@@ -1,3 +1,4 @@
+#AI Disclosure: I used an LLM to check my code to see if anything was missing before submitting. I wrote everything by myself.
 class ServiceRequest:
     def __init__(self, name, number, description):
         self.name = name
